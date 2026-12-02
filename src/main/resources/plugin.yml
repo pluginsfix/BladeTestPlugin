@@ -1,0 +1,10 @@
+name: BladeTestPlugin
+version: '${project.version}'
+main: ru.bladecore.test.BladeTestPlugin
+api-version: '1.16'
+depend: [BladeCore]
+authors: [BladeCore]
+description: Test plugin for BladeCore license check
+commands:
+  bladetest:
+    description: Check BladeTestPlugin license status
